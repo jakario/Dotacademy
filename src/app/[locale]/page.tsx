@@ -163,7 +163,6 @@ export default async function HomePage() {
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-2.5 px-5 py-4 bg-white text-gray-900 font-semibold rounded-xl shadow-sm border border-gray-200 hover:border-blue-600 hover:text-blue-800 hover:shadow-md hover:-translate-y-1 transition-all duration-200"
             >
-              <span aria-hidden="true">📜</span>
               <span>ระบบขอหนังสือรับรอง</span>
             </a>
 
@@ -173,7 +172,6 @@ export default async function HomePage() {
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-2.5 px-5 py-4 bg-white text-gray-900 font-semibold rounded-xl shadow-sm border border-gray-200 hover:border-blue-600 hover:text-blue-800 hover:shadow-md hover:-translate-y-1 transition-all duration-200"
             >
-              <span aria-hidden="true">📷</span>
               <span>ระบบจองคิวช่างภาพ</span>
             </a>
 
@@ -183,7 +181,6 @@ export default async function HomePage() {
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-2.5 px-5 py-4 bg-white text-gray-900 font-semibold rounded-xl shadow-sm border border-gray-200 hover:border-blue-600 hover:text-blue-800 hover:shadow-md hover:-translate-y-1 transition-all duration-200"
             >
-              <span aria-hidden="true">🔧</span>
               <span>ระบบแจ้งซ่อม</span>
             </a>
 
@@ -194,7 +191,6 @@ export default async function HomePage() {
               title="อยู่ระหว่างการพัฒนา"
               className="flex items-center justify-center gap-2 px-5 py-4 bg-gray-100 text-gray-500 font-semibold rounded-xl border border-gray-200 cursor-not-allowed opacity-80"
             >
-              <span aria-hidden="true">📦</span>
               <span>ระบบพัสดุ</span>
               <span className="text-xs font-medium px-2 py-0.5 rounded-full bg-gray-200 text-gray-600">เร็วๆ นี้</span>
             </button>
