@@ -103,12 +103,14 @@ export default async function HomePage() {
         {!session ? (
           <div className="flex flex-col sm:flex-row gap-4 justify-center pt-8" role="group" aria-label="ตัวเลือกการเข้าสู่ระบบ">
             <GoogleLoginButton />
+            {/* ซ่อนปุ่มเข้าสู่ระบบ (ทั่วไป) และสมัครสมาชิกชั่วคราว
             <Link href="/login" className="px-8 py-4 bg-blue-800 text-white font-semibold rounded-xl shadow-md hover:bg-blue-900 hover:-translate-y-1 transition-all duration-200 block">
               เข้าสู่ระบบ (ทั่วไป)
             </Link>
             <Link href="/register" className="px-8 py-4 bg-white text-gray-900 font-semibold rounded-xl shadow-sm border border-gray-300 hover:border-blue-800 hover:text-blue-800 hover:-translate-y-1 transition-all duration-200 block">
               {t('register')}
             </Link>
+            */}
           </div>
         ) : (
           <div className="pt-8 w-full">
@@ -151,6 +153,53 @@ export default async function HomePage() {
             </div>
           </div>
         )}
+
+        <section aria-label="ระบบบริการออนไลน์" className="pt-6 w-full">
+          <h2 className="text-lg font-semibold text-gray-700 mb-4">ระบบบริการออนไลน์</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <a
+              href="https://certificate-request-system-psi.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center gap-2.5 px-5 py-4 bg-white text-gray-900 font-semibold rounded-xl shadow-sm border border-gray-200 hover:border-blue-600 hover:text-blue-800 hover:shadow-md hover:-translate-y-1 transition-all duration-200"
+            >
+              <span aria-hidden="true">📜</span>
+              <span>ระบบขอหนังสือรับรอง</span>
+            </a>
+
+            <a
+              href="https://reserve-photographer.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center gap-2.5 px-5 py-4 bg-white text-gray-900 font-semibold rounded-xl shadow-sm border border-gray-200 hover:border-blue-600 hover:text-blue-800 hover:shadow-md hover:-translate-y-1 transition-all duration-200"
+            >
+              <span aria-hidden="true">📷</span>
+              <span>ระบบจองคิวช่างภาพ</span>
+            </a>
+
+            <a
+              href="https://repair-request-system-tau.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center gap-2.5 px-5 py-4 bg-white text-gray-900 font-semibold rounded-xl shadow-sm border border-gray-200 hover:border-blue-600 hover:text-blue-800 hover:shadow-md hover:-translate-y-1 transition-all duration-200"
+            >
+              <span aria-hidden="true">🔧</span>
+              <span>ระบบแจ้งซ่อม</span>
+            </a>
+
+            <button
+              type="button"
+              disabled
+              aria-disabled="true"
+              title="อยู่ระหว่างการพัฒนา"
+              className="flex items-center justify-center gap-2 px-5 py-4 bg-gray-100 text-gray-500 font-semibold rounded-xl border border-gray-200 cursor-not-allowed opacity-80"
+            >
+              <span aria-hidden="true">📦</span>
+              <span>ระบบพัสดุ</span>
+              <span className="text-xs font-medium px-2 py-0.5 rounded-full bg-gray-200 text-gray-600">เร็วๆ นี้</span>
+            </button>
+          </div>
+        </section>
       </div>
     </main>
   );
